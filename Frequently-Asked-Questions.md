@@ -1,0 +1,11 @@
+## Can I be a tester?
+Yes! We're always looking for testers. Get in touch with us and we'll get you set up to start testing the bot right away. 
+
+## How many servers can I link?
+You can link as many servers as you want! 
+
+## Does this work with _insert name of hosting company here_
+Generally, any host that uses the Pterodactyl panel without modifying the core API too much should work. We are working on validating the bot for hosts using Wisp.gg, as well as some proprietary panels. 
+
+## you guys are super duper awesome and rad and i love you
+Right back at ya :point_right: :sunglasses: :point_right: 
