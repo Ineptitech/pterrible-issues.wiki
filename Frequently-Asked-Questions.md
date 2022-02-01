@@ -1,5 +1,5 @@
 ## Can I be a tester?
-Yes! We're always looking for testers. Get in touch with us and we'll get you set up to start testing the bot right away. 
+Yes! We're always looking for testers. [Get in touch with us](mailto:hello@ineptitech.com?subject=Pterrible Testing) and we'll get you set up to start testing the bot right away. 
 
 ## How many servers can I link?
 You can link as many servers as you want! 
