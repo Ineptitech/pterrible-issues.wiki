@@ -2,7 +2,7 @@
 Yes! We're always looking for testers. [Get in touch with us](mailto:hello@ineptitech.com?subject=Pterrible%20Testing), including information on how to contact you via Discord and we'll get you set up to start testing the bot right away. You can also [Reach out to us on Discord](https://discord.gg/uTfgQ7x).
 
 ## How many servers can I link?
-You can link as many servers as you want! 
+You can link as many servers as you want! We ask that you don't go crazy with it, as this is a public early access bot with limited resources that is being used by lots of other people. 
 
 ## Does this work with _insert name of hosting company here_
 Generally, any host that uses the Pterodactyl panel without modifying the core API too much should work. We are working on validating the bot for hosts using Wisp.gg, as well as some proprietary panels. 
