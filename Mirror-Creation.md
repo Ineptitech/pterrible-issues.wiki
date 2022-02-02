@@ -20,6 +20,6 @@ Click the thumbs up to verify, and it should start outputting the feed! If nothi
 
 ## Removing a Mirror
 
-Removing a mirror is easy! Simply run `?mirror unlink #channelname` , replacing #channelname 
+Removing a mirror is easy! Simply run `?mirror unlink #channelname`, replacing #channelname with the name of the mirror channel. You can also use the server ID here. 
 
 Create the channel you would like for the console mirror. Only one channel per mirror. Run the command "mirror link" followed by the server id and the channel, or leave blank for current channel. For an example: "?mirror link 8e91da53 #my-gmod-server", or "?mirror link 8e91da53 675449896316436541"
