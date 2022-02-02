@@ -1,4 +1,4 @@
-# pterrible-issues
+# Pterrible Discord Bot
 Issue and feature tracking for Pterrible Discord Bot, created by Ineptitech. For more information, go to [our website](https://ineptitech.com) or [visit the purchase page](#). Please see the [FAQ Page](Frequently-Asked-Questions) before emailing us, thank you!
 
 ## Eyo wtf is this
