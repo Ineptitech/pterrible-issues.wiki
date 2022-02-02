@@ -7,5 +7,9 @@ You can link as many servers as you want! We ask that you don't go crazy with it
 ## Does this work with _insert name of hosting company here_
 Generally, any host that uses the Pterodactyl panel without modifying the core API too much should work. We are working on validating the bot for hosts using Wisp.gg, as well as some proprietary panels. 
 
+## Can I have the source code?
+no lmfao
+A public version of the library that was used to create this bot is available [here](https://github.com/Senvr?tab=repositories). It is currently the only publicly available, fully-functional Python library for Pterodactyl 1.x. TODO fix this link
+
 ## you guys are super duper awesome and rad and i love you
 Right back at ya :point_right: :sunglasses: :point_right: 
