@@ -13,7 +13,7 @@ no lmfao
 A public version of the library that was used to create this bot is available [here](https://github.com/Senvr?tab=repositories). It is currently the only publicly available, fully-functional Python library for Pterodactyl 1.x. TODO fix this link
 
 ## Why is the bot called Pterrible? Seems a little unprofessional and self-deprecating.
-Thanks for playing. Our company is called Ineptitech. We pride ourselves on being able to take our work and the quality of our results seriously, without taking ourselves too seriously. If we sound like the kind of company you want to work with (or work for), [hit us up](https://ineptitech.com/#contact). 
+Thanks for playing. Our company is called Ineptitech. We pride ourselves on being able to take our work and the quality of our results seriously _without_ taking ourselves too seriously. We've found that egos stand in the way of productivity. If we sound like the kind of company you want to work with (or work for), [hit us up](https://ineptitech.com/#contact)!
 
 ## you guys are super duper awesome and rad and i love you
 Right back at ya :point_right: :sunglasses: :point_right: 
