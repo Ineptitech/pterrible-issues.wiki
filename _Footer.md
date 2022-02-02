@@ -1,1 +1,0 @@
-### Next Up: [Creating your first mirror](Mirror_Creation)
