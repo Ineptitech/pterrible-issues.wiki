@@ -1,3 +1,13 @@
+## Limitations
+
+For security and simplicity reasons, there are a few limitations on what the bot can do. 
+
+1. Only one API key can be associated with your Discord account at a time (this may be changed in the future as we allow linking game servers from multiple different panels). 
+2. No two Discord accounts can use the same API key. Each user should have their own API key and their own subuser on the panel.
+3. Servers can only be linked to one channel/one mirror at a time. 
+4. Channels can only contain one mirror at a time (this can get very messy).
+
+
 ## Invite the Bot
 
 This is simple enough. Simply use the link below to invite the bot and get started.
