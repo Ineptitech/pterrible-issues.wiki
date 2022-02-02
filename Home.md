@@ -9,6 +9,12 @@ To set up the bot, please see [Getting Started](Getting-Started).
 ## Development Status
 This bot is under development and new features are being added consistently. We are always very open to suggestions and ideas. The bot is available to testers for free while it's still in development. Upon release, it will be available for a reasonable monthly subscription. 
 
+
+# Feedback
+This bot is free in early access because we're looking for feedback and testing, and your input is very valuable to us. We ask that you [report any issues](https://github.com/Ineptitech/pterrible-issues/issues/new?assignees=&labels=&template=bug_report.md&title=) you encounter and [post requests for any features](https://github.com/Ineptitech/pterrible-issues/issues/new?assignees=&labels=&template=feature_request.md&title=) that come to mind. 
+
+
+
 ## Reporting Issues
 You can report issues [here](https://github.com/Ineptitech/pterrible-issues/issues/new?assignees=&labels=&template=bug_report.md&title=). Please follow the instructions and be as clear and descriptive as possible when explaining the issue. Screenshots, screen recordings, and copy-pasted logs are also appreciated. Exact times (include your time zone, please) are extremely helpful in helping us find any corresponding errors in our logs. 
 
