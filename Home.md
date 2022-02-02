@@ -4,7 +4,7 @@ Issue and feature tracking for Pterrible Discord Bot, created by Ineptitech. For
 ## Eyo wtf is this
 Pterrible is a Discord bot that works with the Pterodactyl panel API. It creates *mirrors* between Discord and your game server. A mirror is a Discord channel that shows a live feed of your game server console output and allows you to send console commands to run in that Discord channel.
 
-You will need an API key from the panel. This API key will need console permissions for the servers you want to link at the very minimum. You may also grant additional permissions for other server commands such as start, stop and restart. The bot will associate the key with your Discord account and use it to talk to the Pterodactyl panel API on your behalf. Only one key per account is allowed at this time. To set up the bot, please see [Getting Started](Getting Started).
+You will need an API key from the panel. This API key will need console permissions for the servers you want to link at the very minimum. You may also grant additional permissions for other server commands such as start, stop and restart. The bot will associate the key with your Discord account and use it to talk to the Pterodactyl panel API on your behalf. Only one key per account is allowed at this time. To set up the bot, please see [Getting Started](Getting-Started).
 
 
 ## Development Status
