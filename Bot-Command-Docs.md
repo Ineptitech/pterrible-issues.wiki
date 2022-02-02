@@ -60,4 +60,6 @@ The ID of the server
 
 Creates a mirror linking a server to a Discord channel.
 
-**unlink _serverid_ or _channel_
+**unlink** _serverid_ or _channel_
+
+Unlinks a channel from the server and destroys the mirror.
