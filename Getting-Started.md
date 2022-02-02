@@ -1,6 +1,12 @@
 # HOL UP
 Before you get started here, we ask that you [report any issues](https://github.com/Ineptitech/pterrible-issues/issues/new?assignees=&labels=&template=bug_report.md&title=) you encounter and [post requests for any features](https://github.com/Ineptitech/pterrible-issues/issues/new?assignees=&labels=&template=feature_request.md&title=) that come to mind. This bot is free in early access because we're looking for feedback and testing, and your input is very valuable to us. 
 
+
+***
+
+
+You will need an API key from the panel. This API key will need console permissions for the servers you want to link at the very minimum. You may also grant additional permissions for other server commands such as start, stop and restart. The bot will associate the key with your Discord account and use it to talk to the Pterodactyl panel API on your behalf.
+
 ## Invite the Bot
 
 This is simple enough. Simply use the link below to invite the bot and get started.
