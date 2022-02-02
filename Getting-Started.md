@@ -48,4 +48,4 @@ Users with access to the channel will be able to read the console, which may inc
 ***
 
 
-### Next Up: [Creating your first mirror](Mirror_Creation)
+### Next Up: [Creating your first mirror](Mirror-Creation)
