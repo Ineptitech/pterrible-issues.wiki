@@ -1,3 +1,6 @@
+# HOL UP
+Before you get started here, we ask that you [report any issues](https://github.com/Ineptitech/pterrible-issues/issues/new?assignees=&labels=&template=bug_report.md&title=) you encounter and [post requests for any features](https://github.com/Ineptitech/pterrible-issues/issues/new?assignees=&labels=&template=feature_request.md&title=) that come to mind. This bot is free in early access because we're looking for feedback and testing, and your input is very valuable to us. 
+
 ## Invite the Bot
 
 This is simple enough. Simply use the link below to invite the bot and get started.
