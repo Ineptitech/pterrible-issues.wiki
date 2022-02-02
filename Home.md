@@ -4,7 +4,7 @@ Issue and feature tracking for Pterrible Discord Bot, created by Ineptitech. For
 ## Eyo wtf is this
 Pterrible is a Discord bot that works with the Pterodactyl panel API. It creates *mirrors* between Discord and your game server. A mirror is a Discord channel that shows a live feed of your game server console output and allows you to send console commands to run in that Discord channel.
 
-You will need an API key from the panel. This API key will need console permissions for the servers you want to link at the very minimum. You may also grant additional permissions for other server commands such as start, stop and restart. The bot will associate the key with your Discord account and use it to talk to the Pterodactyl panel API on your behalf. Only one key per account is allowed at this time. To set up the bot, please see [Getting Started](Getting-Started).
+To set up the bot, please see [Getting Started](Getting-Started).
 
 ## Development Status
 This bot is under development and new features are being added consistently. We are always very open to suggestions and ideas. The bot is available to testers for free while it's still in development. Upon release, it will be available for a reasonable monthly subscription. 
@@ -16,4 +16,19 @@ You can report issues [here](issues). Please follow the instructions and be as c
 ## Requesting Features
 
 This bot is under heavy development and we're always open to new feature ideas! As with bug reports, please explain the feature in detail, and if you really want to go the extra mile, sketch up a little example in Paint to get your idea across :)
+
+
+
+***
+
+
+
+## Limitations
+
+For security and simplicity reasons, there are a few limitations on what the bot can do. 
+
+1. Only one API key can be associated with your Discord account at a time (this may be changed in the future as we allow linking game servers from multiple different panels). 
+2. No two Discord accounts can use the same API key. Each user should have their own API key and their own subuser on the panel.
+3. Servers can only be linked to one channel/one mirror at a time. 
+4. Channels can only contain one mirror at a time (this can get very messy).
 
