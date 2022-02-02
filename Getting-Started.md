@@ -36,4 +36,7 @@ When you run a command with the bot, it uses the API key that you enter yourself
 Users with access to the channel will be able to read the console, which may include passwords or IP addresses, but without a registered API key, they will not be able to run commands on the server, even if they have permission to send messages in that Discord channel.
 
 
+***
+
+
 ### Next Up: [Creating your first mirror](Mirror_Creation)
