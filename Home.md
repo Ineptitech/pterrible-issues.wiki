@@ -11,7 +11,7 @@ This bot is under development and new features are being added consistently. We 
 
 
 # Feedback
-This bot is free in early access because we're looking for feedback and testing, and your input is very valuable to us. We ask that you [report any issues](https://github.com/Ineptitech/pterrible-issues/issues/new?assignees=&labels=&template=bug_report.md&title=) you encounter and [post requests for any features](https://github.com/Ineptitech/pterrible-issues/issues/new?assignees=&labels=&template=feature_request.md&title=) that come to mind. 
+This bot is free in early access because we're looking for feedback and testing, and your input is very valuable to us. We ask that you [report any issues](https://github.com/Ineptitech/pterrible-issues/issues/new?assignees=&labels=&template=bug_report.md&title=) you encounter and [post requests for any features](https://github.com/Ineptitech/pterrible-issues/issues/new?assignees=&labels=&template=feature_request.md&title=) that come to mind. Testers who provide valuable feedback will be grandfathered into the full release at a discounted rate or for free, at our discretion. 
 
 
 
